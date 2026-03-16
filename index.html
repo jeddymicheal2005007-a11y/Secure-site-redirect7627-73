@@ -1,0 +1,674 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>Join Bank Wallet - Earn Money Online</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --whatsapp-green: #25D366;
+            --whatsapp-dark: #128C7E;
+            --bg-white: #ffffff;
+            --bg-light: #f8f9fa;
+            --bg-card: #ffffff;
+            --text-primary: #1a1a1a;
+            --text-secondary: #666666;
+            --border-color: #e5e7eb;
+        }
+
+        body {
+            font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+            background: var(--bg-white);
+            color: var(--text-primary);
+            min-height: 100vh;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 480px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Urgency Bar */
+        .urgency-bar {
+            background: linear-gradient(90deg, #dc2626, #ef4444);
+            color: white;
+            text-align: center;
+            padding: 12px;
+            font-size: 13px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 40px 0 30px;
+            text-align: center;
+            background: linear-gradient(180deg, #f0fdf4 0%, var(--bg-white) 100%);
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(37, 211, 102, 0.1);
+            border: 1px solid rgba(37, 211, 102, 0.3);
+            color: var(--whatsapp-dark);
+            padding: 8px 16px;
+            border-radius: 50px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-bottom: 24px;
+        }
+
+        .badge::before {
+            content: '';
+            width: 8px;
+            height: 8px;
+            background: var(--whatsapp-green);
+            border-radius: 50%;
+            animation: blink 1.5s infinite;
+        }
+
+        @keyframes blink {
+            0%, 100% { opacity: 1; }
+            50% { opacity: 0.3; }
+        }
+
+        h1 {
+            font-size: 32px;
+            font-weight: 800;
+            line-height: 1.2;
+            margin-bottom: 16px;
+            color: var(--text-primary);
+        }
+
+        .highlight {
+            color: var(--whatsapp-dark);
+            position: relative;
+            display: inline-block;
+        }
+
+        .highlight::after {
+            content: '';
+            position: absolute;
+            bottom: -4px;
+            left: 0;
+            width: 100%;
+            height: 3px;
+            background: var(--whatsapp-green);
+            border-radius: 2px;
+            opacity: 0.3;
+        }
+
+        .subheadline {
+            font-size: 18px;
+            color: var(--text-secondary);
+            font-weight: 500;
+            margin-bottom: 32px;
+            line-height: 1.5;
+        }
+
+        /* Counter Section */
+        .counter-section {
+            background: var(--bg-card);
+            border-radius: 16px;
+            padding: 24px;
+            margin: 0 20px 32px;
+            border: 2px solid var(--whatsapp-green);
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+            text-align: center;
+        }
+
+        .counter-text {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-primary);
+            line-height: 1.5;
+        }
+
+        .counter-text span {
+            color: var(--whatsapp-dark);
+            font-size: 24px;
+            display: block;
+            margin-top: 8px;
+        }
+
+        /* CTA Button */
+        .btn-primary {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+            width: 100%;
+            background: linear-gradient(135deg, var(--whatsapp-green) 0%, var(--whatsapp-dark) 100%);
+            color: white;
+            border: none;
+            padding: 20px 32px;
+            border-radius: 16px;
+            font-size: 18px;
+            font-weight: 700;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            cursor: pointer;
+            text-decoration: none;
+            margin-bottom: 16px;
+            box-shadow: 0 8px 32px rgba(37, 211, 102, 0.3);
+            transition: transform 0.2s;
+        }
+
+        .btn-primary:active {
+            transform: scale(0.98);
+        }
+
+        .btn-icon {
+            width: 24px;
+            height: 24px;
+            fill: currentColor;
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            font-size: 14px;
+            color: var(--text-secondary);
+            margin-bottom: 40px;
+            font-weight: 500;
+        }
+
+        .trust-badge::before {
+            content: '✓';
+            width: 20px;
+            height: 20px;
+            background: var(--whatsapp-green);
+            color: white;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        /* Screenshots Section */
+        .screenshots-section {
+            padding: 40px 0;
+            background: var(--bg-light);
+            overflow: hidden;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 24px;
+            padding: 0 20px;
+        }
+
+        .section-header h2 {
+            font-size: 24px;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .section-header p {
+            color: var(--text-secondary);
+            font-size: 15px;
+        }
+
+        /* Horizontal Scroll Container */
+        .screenshot-scroll {
+            display: flex;
+            gap: 16px;
+            overflow-x: auto;
+            padding: 20px;
+            scroll-snap-type: x mandatory;
+            -webkit-overflow-scrolling: touch;
+            scrollbar-width: none;
+        }
+
+        .screenshot-scroll::-webkit-scrollbar {
+            display: none;
+        }
+
+        .screenshot-card {
+            flex: 0 0 auto;
+            width: 280px;
+            background: var(--bg-card);
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+            scroll-snap-align: center;
+            border: 1px solid var(--border-color);
+        }
+
+        /* IMAGE STYLING - OPTIMIZED FOR MOBILE SCREENS */
+        .screenshot-image-container {
+            width: 100%;
+            height: 500px; /* Fixed height for consistency */
+            background: #f3f4f6;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .screenshot-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover; /* Makes image fill container nicely */
+            object-position: top center; /* Shows top of screenshot (usually most important) */
+        }
+
+        /* Alternative: Use contain if you want to see full image */
+        .screenshot-image-contain {
+            width: 100%;
+            height: 100%;
+            object-fit: contain; /* Shows full image with possible letterboxing */
+            background: #000;
+        }
+
+        .screenshot-caption {
+            padding: 16px;
+            text-align: center;
+            background: white;
+        }
+
+        .screenshot-caption h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .screenshot-caption p {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        /* Explanation Section */
+        .explanation {
+            background: var(--bg-card);
+            border-radius: 20px;
+            padding: 28px;
+            margin: 0 20px 24px;
+            border: 1px solid var(--border-color);
+        }
+
+        .section-title {
+            font-size: 20px;
+            font-weight: 700;
+            margin-bottom: 16px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .section-icon {
+            width: 32px;
+            height: 32px;
+            background: rgba(37, 211, 102, 0.1);
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--whatsapp-dark);
+        }
+
+        .explanation-text {
+            color: var(--text-secondary);
+            font-size: 15px;
+            line-height: 1.7;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            gap: 12px;
+            margin: 0 20px 40px;
+        }
+
+        .feature-item {
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            background: var(--bg-card);
+            padding: 20px;
+            border-radius: 12px;
+            border: 1px solid var(--border-color);
+        }
+
+        .feature-icon {
+            width: 48px;
+            height: 48px;
+            background: rgba(37, 211, 102, 0.1);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 24px;
+            flex-shrink: 0;
+        }
+
+        .feature-text h3 {
+            font-size: 16px;
+            font-weight: 600;
+            margin-bottom: 4px;
+        }
+
+        .feature-text p {
+            font-size: 13px;
+            color: var(--text-secondary);
+        }
+
+        /* Payment Proof Section */
+        .proof-section {
+            background: var(--bg-light);
+            padding: 40px 20px;
+            margin-bottom: 40px;
+        }
+
+        .proof-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            margin-top: 20px;
+        }
+
+        .proof-item {
+            background: white;
+            border-radius: 12px;
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+            aspect-ratio: 1;
+        }
+
+        .proof-image {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        /* Final CTA */
+        .final-cta {
+            background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+            border-radius: 24px;
+            padding: 32px 24px;
+            text-align: center;
+            border: 2px solid rgba(37, 211, 102, 0.3);
+            margin: 0 20px 40px;
+        }
+
+        .final-cta h2 {
+            font-size: 24px;
+            font-weight: 800;
+            margin-bottom: 12px;
+        }
+
+        .final-cta p {
+            color: var(--text-secondary);
+            font-size: 15px;
+            margin-bottom: 24px;
+        }
+
+        /* Floating Button */
+        .fab {
+            position: fixed;
+            bottom: 24px;
+            right: 24px;
+            width: 64px;
+            height: 64px;
+            background: linear-gradient(135deg, var(--whatsapp-green) 0%, var(--whatsapp-dark) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            box-shadow: 0 8px 32px rgba(37, 211, 102, 0.4);
+            cursor: pointer;
+            z-index: 99;
+            text-decoration: none;
+            animation: bounce 2s infinite;
+        }
+
+        @keyframes bounce {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .fab svg {
+            width: 32px;
+            height: 32px;
+            fill: white;
+        }
+
+        /* Footer */
+        .footer {
+            text-align: center;
+            padding: 24px;
+            color: var(--text-secondary);
+            font-size: 12px;
+            border-top: 1px solid var(--border-color);
+            background: var(--bg-light);
+        }
+
+        .footer-links {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--text-secondary);
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        @media (max-width: 480px) {
+            h1 { font-size: 28px; }
+            .screenshot-card { width: 260px; }
+            .screenshot-image-container { height: 450px; }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="urgency-bar">
+        🔥 Limited Spots Available - Join Before It's Full!
+    </div>
+
+    <!-- Hero -->
+    <section class="hero">
+        <div class="container">
+            <div class="badge">✨ Free Entry - Start Today</div>
+            <h1>Join <span class="highlight">100+</span> Members Today Who Are Earning From This Platform</h1>
+            <p class="subheadline">Hurry now and learn how people are making money daily from their phones.</p>
+
+            <div class="counter-section">
+                <div class="counter-text">
+                    Join 100+ people already learning how to earn from this platform
+                    <span>🚀 Start Your Journey Now</span>
+                </div>
+            </div>
+
+            <a href="https://chat.whatsapp.com/HNpEr0ngcfg1cTjZoB3AOQ?mode=hq1tcla" class="btn-primary">
+                <svg class="btn-icon" viewBox="0 0 24 24">
+                    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+                </svg>
+                Join WhatsApp Group Now
+            </a>
+
+            <div class="trust-badge">
+                Trusted by 100+ earners already
+            </div>
+        </div>
+    </section>
+
+    <!-- Screenshots with YOUR IMAGE -->
+    <section class="screenshots-section">
+        <div class="section-header">
+            <h2>Real Results from Real Members</h2>
+            <p>See how others are earning with Bank Wallet</p>
+        </div>
+
+        <div class="screenshot-scroll">
+            <!-- YOUR IMAGE IS HERE - WORKING EXAMPLE -->
+            <div class="screenshot-card">
+                <div class="screenshot-image-container">
+                    <img src="https://i.imgur.com/gB4tXTy.jpeg" 
+                         class="screenshot-image" 
+                         alt="Bank Wallet Earnings Proof">
+                </div>
+                <div class="screenshot-caption">
+                    <h3>Real Earnings</h3>
+                    <p>Member payout proof</p>
+                </div>
+            </div>
+
+            <!-- Add more images below using the same format -->
+            <div class="screenshot-card">
+                <div class="screenshot-image-container">
+                    <!-- Replace with your next image URL -->
+                    <img src="https://i.postimg.cc/DfqF0jd1/Screenshot-2026-03-16-07-57-13-50-3ebde37202413aaa6f1b75bd7f8db3bf.jpg" 
+                         class="screenshot-image" 
+                         alt="Screenshot 2">
+                </div>
+                <div class="screenshot-caption">
+                    <h3>Easy Interface</h3>
+                    <p>Simple to navigate</p>
+                </div>
+            </div>
+
+            <div class="screenshot-card">
+                <div class="screenshot-image-container">
+                    <img src="https://i.postimg.cc/6phfQXyK/Screenshot-2026-03-16-08-04-42-72-3ebde37202413aaa6f1b75bd7f8db3bf.jpg" 
+                         class="screenshot-image" 
+                         alt="Screenshot 3">
+                </div>
+                <div class="screenshot-caption">
+                    <h3>Instant Withdrawals</h3>
+                    <p>Quick payments</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Explanation -->
+    <section class="explanation">
+        <div class="section-title">
+            <div class="section-icon">💡</div>
+            What You'll Learn
+        </div>
+        <p class="explanation-text">
+            Discover simple, proven ways to earn money online using the <strong>Bank Wallet app</strong>. Our community shares step-by-step strategies that work with just your smartphone. No experience needed—perfect for beginners looking to start their online income journey today.
+        </p>
+    </section>
+
+    <!-- Features -->
+    <section class="features">
+        <div class="feature-item">
+            <div class="feature-icon">🌱</div>
+            <div class="feature-text">
+                <h3>Beginner Friendly</h3>
+                <p>No prior experience required. Start from zero.</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">📱</div>
+            <div class="feature-text">
+                <h3>Works With Just Your Phone</h3>
+                <p>Earn anywhere, anytime. No computer needed.</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">📋</div>
+            <div class="feature-text">
+                <h3>Step-by-Step Guidance</h3>
+                <p>Follow our proven roadmap to success.</p>
+            </div>
+        </div>
+        <div class="feature-item">
+            <div class="feature-icon">👥</div>
+            <div class="feature-text">
+                <h3>Join Others Already Learning</h3>
+                <p>Be part of a supportive earning community.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Payment Proofs -->
+    <section class="proof-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Payment Proofs</h2>
+                <p>Recent payouts to our members</p>
+            </div>
+            
+            <div class="proof-grid">
+                <div class="proof-item">
+                    <img src="https://i.postimg.cc/nLs0zWm5/Screenshot-2026-01-31-08-47-02-20-6012fa4d4ddec268fc5c7112cbb265e7.jpg" 
+                         class="proof-image" 
+                         alt="Payment 1">
+                </div>
+                <div class="proof-item">
+                    <img src="https://i.imgur.com/LqroEjy.jpeg" 
+                         class="proof-image" 
+                         alt="Payment 2">
+                </div>
+                <div class="proof-item">
+                    <img src="https://i.imgur.com/ldjjHJO.jpeg https://i.imgur.com/0XuvZ3W.jpeg" 
+                         class="proof-image" 
+                         alt="Payment 3">
+              </div>
+                <div class="proof-item">
+                    <img src="https://i.imgur.com/ldjjHJO.jpeg https://i.imgur.com/0XuvZ3W.jpeg" 
+                         class="proof-image" 
+                         alt="Payment 4">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Final CTA -->
+    <section class="final-cta">
+        <h2>Don't Miss Out! 🚀</h2>
+        <p>Join 100+ members already earning. Spots are filling up fast!</p>
+        <a href="https://chat.whatsapp.com/HNpEr0ngcfg1cTjZoB3AOQ?mode=hq1tcla" class="btn-primary">
+            <svg class="btn-icon" viewBox="0 0 24 24">
+                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+            </svg>
+            Join WhatsApp Group Now
+        </a>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-links">
+            <a href="mailto:bankwalletserviceagent@gmail.com">Email Support</a>
+            <a href="https://t.me/Bankwalletserviceagent">Telegram</a>
+        </div>
+        <p>© 2024 Bank Wallet Community. All rights reserved.</p>
+    </footer>
+
+    <!-- Floating Button -->
+    <a href="https://chat.whatsapp.com/HNpEr0ngcfg1cTjZoB3AOQ?mode=hq1tcla" class="fab">
+        <svg viewBox="0 0 24 24">
+            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+        </svg>
+    </a>
+
+</body>
+</html>
